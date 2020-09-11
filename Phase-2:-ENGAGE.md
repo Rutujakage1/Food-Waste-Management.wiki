@@ -1,3 +1,9 @@
+### 2.1: Observation diary
+
+![image](https://user-images.githubusercontent.com/69888083/92936292-8a75b480-f467-11ea-88e7-710a42c9a69a.png)
+
+![image](https://user-images.githubusercontent.com/69888083/92936130-5bf7d980-f467-11ea-8b5f-ae0cf59ea104.png)
+
 ## 2.2: Framing the design Challenge (Social Issue)
 
 **What is the problem you’re trying to solve?**                                    
