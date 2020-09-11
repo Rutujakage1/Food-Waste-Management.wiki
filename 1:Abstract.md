@@ -1,4 +1,3 @@
-### ABSTRACT
 Our journey towards implementing an innovation in the society included a visit to the bus stand,
 Sai-Nagar, NGOs and then finally the hotels and the chat centers .Initially we visited the bus stand
 and discovered all the government issues related to cleanliness and inconvenience .After our first
@@ -30,7 +29,7 @@ have taken an initiative to aware everyone regarding Wi-fi dustbins and will be 
 future coming years. Through these solutions we have taken a small initiative in developing a
 change in the society.
 
-## PHASE 1 Introduction
+## Introduction
 
 ### 1.1 What is social Innovation?
 Social innovation is the process of developing and deploying effective solutions to
