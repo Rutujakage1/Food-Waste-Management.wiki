@@ -51,7 +51,7 @@ society may be a significant social issue in another society. The line between a
 issue and a public issue may be subjective; however, when a large enough sector of society
 is affected by an issue, it becomes a social issue.
 
-## 1.2 Picturize Your Issues
+### 1.2 Picturize Your Issues
 
 Initially we visited the bus stand and discovered all the government issues related to
 cleanliness and inconvenience. Then we went to a local colony called Sai Nagar where
