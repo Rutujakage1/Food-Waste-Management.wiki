@@ -1,33 +1,45 @@
-## Welcome to the Project : Food Waste Management 
+# Welcome to the Project : Food Waste Management 
 
-### ABSTRACT
-Our journey towards implementing an innovation in the society included a visit to the bus stand,
-Sai-Nagar, NGOs and then finally the hotels and the chat centers .Initially we visited the bus stand
-and discovered all the government issues related to cleanliness and inconvenience .After our first
-visit we went to - a local colony called Sai Nagar where people were facing problems due to
-irregular supply of water which came in every 8-10days which was unclean and unsafe to drink. He
-area also suffered from unclean environment and no provision of dustbins and roads for waste
-management, then we went to a NGOs which included Kutumb kalyan sangh there we came across
-the problems faced by the patients due to lack of water uncomfortable sitting area and broken
-instruments. But we concluded that all these we came across were government sector problems so
-we decided to choose a local important issue and work on it.
 
-So, we visited local hotels and chat centers and decided to work on Food wastage issue. Every food
-center we visited suffered from almost the same issue i.e., lot of food wastage and inconvenience in
-its disposal due to which people around the area faced stinky smell and unhealthy environment
-around.                 
-We surveyed 4 Hotels in an around the environment:            
- a. Panjurlii                          
-                    b. Ganesh                    
-                       c. Vilayatee Tadaka             
+## 2.2: Framing the design Challenge (Social Issue)
 
-Even the college messes and local messes faced the same issue. So, we decided to create an
-alternative environmental friendly way of dealing with the waste hence we decided to convert the
-spoiled food into bio-manure and create an ecological use of it.
-Once we were ready with the manure, we distributed it to the nurseries who gave us a positive
-output by using it.
-We thought of working on waste management and so we decided to work on Wi-Fi dustbins. At
-the present level due to technical unawareness we have made a paper model model, but here we
-have taken an initiative to aware everyone regarding Wi-fi dustbins and will be working on it in
-future coming years. Through these solutions we have taken a small initiative in developing a
-change in the society
+**What is the problem you’re trying to solve?**                                    
+  The issue we are focusing and trying to solve is the wastage of food. Excess food
+produced in mess, hotels, canteen and ceremonies is being dumped and is not properly
+utilized, we found it as major issue running around our localities. so, we have decided to
+bring a change and deal with this regular issue, and make our contribution in making an
+innovation.
+
+**1) Take a stab (make an attempt) at framing it as a social issue.**                  
+  “Collection, Creation, Innovation of food waste”.
+
+ **2) Now state the ultimate impact you’re trying to have.**                             
+  We are trying to bring a change in the society through our project which we are going
+to implement for the human welfare. We are trying to solve the problem if not
+completely but somewhere will try and make a change We will bring the change
+through our innovation. 
+
+**3) What are some possible solutions to your problem?**       
+  Think broadly. It’s fine to start a project with a hunch (guess) or two, but make sure
+you allow for surprising outcomes.                 
+1. Our solution to this problem is to reuse the wasted food available and convert it into a
+Bio-manure which in turn sorts the issues related to food wastage.                   
+2.An alternate solution, is to collect and distribute the excess food available to the poor
+and the needy ones.                                  
+3.The best solution for this problem is to bring awareness among people regarding food
+wastage.           
+4.we have a plan to design a dustbin which gives Wi-Fi -internet to people. This dustbin is  
+called as Wi-Fi dustbin.       
+
+**4) Finally, write down some of the context and constraints that you would face.**           
+          They could be geographic, technological, time-based, or have to do with the
+ population you’re trying to reach.              
+ In our attempt to solve this problem we may come across a series of constraint:
+1) First of all, technical hindrance we being first year students
+2) Co-operation from the people when we share our problems
+3) Principle amount required for a set up
+4) team co-operation
+5) Time management
+6) Does your original question need a tweak? Try it again.
+No, we have confident about our solution to solve this problem. Not completely but
+bit by bit this solution will surely bring a change.
