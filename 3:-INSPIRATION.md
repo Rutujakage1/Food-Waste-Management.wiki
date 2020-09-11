@@ -58,9 +58,9 @@ connected to the issue.
 ## 3.3.1 Learn from People          
 Remember to reference the interview guide you created. Depending on who you are
 talking to, you will want to tailor your questions to address this person specifically.            
-• We had a discussion with Hanji sir and Deepak sir.
+• We had a discussion with Hanji sir and Deepak sir.             
 • Usually the waste is been supplied to municipality.            
-• As the workers in their hotel were uneducated, so they don’t follow the method of segregation.
+• As the workers in their hotel were uneducated, so they don’t follow the method of segregation.               
 • He suggested us for an awareness programme.             
 • He also told us that maximum of dry food waste is collected every evening which cannot be reused or donated to anyone.             
 • He said that if any edible food is left then the customers will take away & if the food is left in kitchen then it would be consumed by workers.          
